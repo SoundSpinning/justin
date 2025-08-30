@@ -1,5 +1,5 @@
 ---
-# Segun Va! (mid-90s) Discography - rock trio from Barakaldo (Basque Country)
+# Justin Manser (90s - 2025) Mixes
 Light Music Badge web app
 
 ## Description
