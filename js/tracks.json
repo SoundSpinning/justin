@@ -1,0 +1,45 @@
+{ "tabs": [
+    {
+    "n_tab":1,
+    "tabTit": "Mix.1",
+    "name": "nav-m1",
+    "title": "Album Mixes",
+    "text": " : Pre-production rough 1st mixes.",
+    "active": "show active",
+    "collapse": "collapse",
+    "tabId": "Tracks",
+    "tracks": [
+      {
+        "trackId":1,
+        "name": "A Celebration of Youth",
+        "year": " (2025)",
+        "file": "Justin Manser - A Celebration of Youth.mp3"
+      },
+      {
+        "trackId":2,
+        "name": "For Me",
+        "year": " (2025)",
+        "file": "Justin Manser - For Me.mp3"
+      },
+      {
+        "trackId":3,
+        "name": "It Was 1999",
+        "year": " (2025)",
+        "file": "Justin Manser - It Was (1999).mp3"
+      },
+      {
+        "trackId":4,
+        "name": "Markal Tap Jam",
+        "year": " (2025)",
+        "file": "Justin Manser - MARKAL TAP JAM.mp3"
+      },
+      {
+        "trackId":5,
+        "name": "You 2 Dance",
+        "year": " (2025)",
+        "file": "Justin Manser - You 2 Dance.mp3"
+      }
+    ]
+    }
+  ]
+}
